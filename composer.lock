@@ -6444,26 +6444,25 @@
         },
         {
             "name": "spatie/period",
-            "version": "2.4.0",
+            "version": "2.4.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/period.git",
-                "reference": "85fbbea7b24fdff0c924aeed5b109be93c025850"
+                "reference": "395ae5cc2503dbb06740fb2f11c207ab26c92910"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/period/zipball/85fbbea7b24fdff0c924aeed5b109be93c025850",
-                "reference": "85fbbea7b24fdff0c924aeed5b109be93c025850",
+                "url": "https://api.github.com/repos/spatie/period/zipball/395ae5cc2503dbb06740fb2f11c207ab26c92910",
+                "reference": "395ae5cc2503dbb06740fb2f11c207ab26c92910",
                 "shasum": ""
             },
             "require": {
-                "php": "^8.0"
+                "php": "^8.2"
             },
             "require-dev": {
                 "larapack/dd": "^1.1",
-                "nesbot/carbon": "^2.63",
-                "pestphp/pest": "^1.22",
-                "phpunit/phpunit": "^9.5",
+                "nesbot/carbon": "^3.10",
+                "pestphp/pest": "^3.8 || ^4.0 || ^5.0",
                 "spatie/ray": "^1.31"
             },
             "type": "library",
@@ -6492,9 +6491,9 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/period/issues",
-                "source": "https://github.com/spatie/period/tree/2.4.0"
+                "source": "https://github.com/spatie/period/tree/2.4.11"
             },
-            "time": "2023-02-20T14:31:09+00:00"
+            "time": "2026-12-24T10:29:16+00:00"
         },
         {
             "name": "symfony/cache",
